@@ -1,5 +1,6 @@
 # Elenco di tutti i video del canale e di come vengono trattati dal sito.
 # Formato: ID | data | stato | approfondimento | titolo
+LQZoJ38-Vco | 2026-12-04 | pubblicato in Tech Lab (indicata nel file di testo) | approfondimento: si | BASTA FOGLIETTI E APPUNTI! Ho creato il mio garage digitale
 coI2lHeADTs | 2026-11-27 | pubblicato in Old Garage (parole nel titolo) | approfondimento: no | BASTA PERDERSI! Il ciclocomputer GPS da 150 € definitivo!
 9Q67RrNStIk | 2026-11-20 | NASCOSTO (non classificato) | approfondimento: no | FILM, MUSICA, FOTO: TUTTO GRATIS!
 hLYyjSyptDY | 2026-11-13 | pubblicato in Old Garage (parole nel titolo) | approfondimento: no | LA GRAVEL NON BASTA! Trasformiamo una vecchia MTB in una moderna MTB tuttofare!
